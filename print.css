@@ -1,0 +1,78 @@
+@media print {
+    @page {
+        size: auto;
+        margin: 0.75in;
+    }
+
+    body {
+        background: #fff !important;
+        color: #000 !important;
+        font-family: Arial, "Times New Roman", sans-serif !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    *, *::before, *::after {
+        background: transparent !important;
+        color: #000 !important;
+        box-shadow: none !important;
+        text-shadow: none !important;
+    }
+
+    .resume-container,
+    .main-grid,
+    .column-left,
+    .column-right {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        float: none !important;
+    }
+
+    nav, 
+    .navbar, 
+    footer, 
+    button, 
+    .btn, 
+    .hero, 
+    img, 
+    svg, 
+    .icon, 
+    .decorative {
+        display: none !important;
+    }
+
+    .section {
+        margin-top: 20px !important;
+        margin-bottom: 20px !important;
+        padding: 0 !important;
+    }
+
+    h1, h2, h3, h4, h5, h6, .section-title {
+        margin-top: 15px !important;
+        margin-bottom: 5px !important;
+        padding: 0 !important;
+    }
+
+    h1, h2, h3, h4, .section-title, .item-header {
+        page-break-after: avoid;
+        break-after: avoid;
+    }
+
+    p, ul, li, .item, .skills-block, .skill-item {
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+
+    a {
+        text-decoration: underline !important;
+    }
+
+    a::after {
+        content: " (" attr(href) ")";
+        font-size: 0.9em;
+        word-break: break-all;
+    }
+}
